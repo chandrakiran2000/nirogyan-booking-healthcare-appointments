@@ -1,70 +1,70 @@
-# Getting Started with Create React App
+# 🩺 NirogGyan - Healthcare Appointment Booking
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+NirogGyan is a modern healthcare appointment booking web application built using React. Users can browse doctors, search by name or specialization, view profiles, and book appointments. The UI is styled with Material UI (MUI) and designed to be clean and responsive.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🧰 Tools / Libraries Used
 
-### `npm start`
+- **React.js** – Frontend UI library
+- **React Router DOM** – Routing between pages
+- **Material UI (MUI)** – UI components and icons
+- **JavaScript (ES6+)**
+- **HTML5 & CSS3**
+- **Git & GitHub**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📦 Installed NPM Packages
 
-### `npm test`
+```bash
+npm install
+npm install react-router-dom
+npm install @mui/material @emotion/react @emotion/styled
+npm install @mui/icons-material
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🚀 Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Clone the Repository
+```bash
+git clone https://github.com/YOUR_USERNAME/nirogyan-booking-healthcare.git
+cd nirogyan-booking-healthcare
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 2. Install Dependencies
+```bash
+npm install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 3. Start Development Server
+```bash
+npm start
+```
 
-### `npm run eject`
+Visit the app in your browser: `http://localhost:3000`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ✨ Features
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- 🔍 Search doctors by name or specialization
+- 👨‍⚕️ View detailed doctor profiles
+- 📅 Book appointments via form
+- 🔁 Route-based navigation using React Router
+- 🧩 Clean and responsive UI with MUI
+- 🚨 Form validation and submission confirmation alerts
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🐞 Challenges Faced & Solutions
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+| Challenge | Solution |
+|----------|----------|
+| Search input not updating when cleared | Used `useEffect` with state to dynamically filter and reset doctors list on input change |
+| Accessing doctor details from dynamic route | Used `useParams()` from React Router to extract `:id` from URL |
+| Managing conditional rendering | Checked `Object.keys(doctor).length === 0` to display loader or doctor details appropriately |
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
